@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gotti Family — семья в Grand Mobile</title>
+<meta name="theme-color" content="#06132b">
+<meta name="description" content="Семья Gotti Family в игре Grand Mobile (Гранд Мобайл). Вместе с 3 мая 2024 года. Состав семьи, зал славы, фотоальбом и ссылка на наш Discord.">
+<link rel="canonical" href="https://elriksonn.github.io/gotti-family/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gotti Family">
+<meta property="og:url" content="https://elriksonn.github.io/gotti-family/">
+<meta property="og:title" content="Gotti Family — семья в Grand Mobile">
+<meta property="og:description" content="Семья Gotti Family в игре Grand Mobile (Гранд Мобайл). Вместе с 3 мая 2024 года. Состав семьи, зал славы, фотоальбом и ссылка на наш Discord.">
+<meta property="og:image" content="https://elriksonn.github.io/gotti-family/winter.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Gotti Family","alternateName":"Gotti Family Grand Mobile","url":"https://elriksonn.github.io/gotti-family/","inLanguage":"ru","description":"Семья Gotti Family в игре Grand Mobile (Гранд Мобайл). Вместе с 3 мая 2024 года. Состав семьи, зал славы, фотоальбом и ссылка на наш Discord."}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#fff;background:#041128;font-family:Arial,sans-serif}
+main{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden;isolation:isolate;background:url(winter.webp) center/100% 100% no-repeat}
+main:before{content:"";position:absolute;inset:0;background:linear-gradient(#02081844,transparent 42%,#02081812 68%,#01061577);z-index:-1}
+nav{position:absolute;top:max(24px,env(safe-area-inset-top));right:max(3vw,20px);display:flex;gap:10px;z-index:1}
+button{display:grid;place-items:center;position:relative;width:48px;height:48px;cursor:pointer;border:1px solid #ffedcb66;background:#071528bc;color:white;backdrop-filter:blur(14px);box-shadow:0 3px 12px #02071844;border-radius:15px;transition:.22s}
+button:hover,button:focus-visible{border-color:#ffdaa0;background:#152340;outline:none}
+button[aria-pressed=true]{color:#ffdaa0;border-color:#ffd18eaa}
+button svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+button:after{content:attr(aria-label);position:absolute;top:calc(100% + 10px);right:0;white-space:nowrap;font-size:13px;color:white;background:#061127ed;border-radius:9px;padding:9px 13px;pointer-events:none;opacity:0;transition:.2s}
+@media(hover:hover){button:hover:after{opacity:1}}
+button:focus-visible:after{opacity:1}
+[aria-pressed=true] .slash{display:none}
+section{position:absolute;top:34%;transform:translateY(-50%);text-align:center;filter:drop-shadow(0 4px 16px #0007)}
+h1{margin:1.3vh 0 2vh;font:normal min(7.15vw,13vh)/1 'Times New Roman',serif;letter-spacing:.038em;white-space:nowrap;color:#ffda91;background:linear-gradient(#fff9de 12%,#ffe8b7 36%,#dfab5b 64%,#fff0c8 88%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.crest{width:clamp(44px,4vw,82px);fill:#ffdaa0}
+p{display:flex;align-items:center;justify-content:center;gap:1.6em;margin:0;color:#f7e9cb;font:600 clamp(10px,1vw,18px) Arial;letter-spacing:.5em}
+p:before,p:after{content:"";width:clamp(48px,7vw,130px);height:1px;background:linear-gradient(90deg,transparent,#ffda90)}
+p:after{transform:rotate(180deg);margin-left:-.5em}
+#flakes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@media(max-aspect-ratio:9/10){main{background-image:url(mobile.webp)}section{top:38%}h1{font-size:16vw;line-height:1.02;white-space:normal}h1 span{display:block;font-size:.55em;letter-spacing:.32em;padding-left:.32em;margin-top:8px}.crest{width:13vw}p{font-size:10px;letter-spacing:.36em}nav{top:max(18px,env(safe-area-inset-top))}button{width:44px;height:44px}}
+@media(max-height:480px){nav{top:12px;right:12px}button{width:39px;height:39px}.crest{width:34px}}
+#dayview,#dayview img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#dayview{z-index:-2;opacity:0;transition:opacity .52s cubic-bezier(.35,0,.25,1)}
+.day #dayview{opacity:1}
+.day button{background:#f3f9fff2;color:#18314e;border-color:#ffffffad}
+.day button[aria-pressed=true]{color:#90530c}
+.day button:hover,.day button:focus-visible{outline:2px solid #f6bf65}
+#moon,.day #sun{display:none}
+.day #moon{display:block}
+.day section{filter:drop-shadow(0 2px 4px #091932aa) drop-shadow(0 2px 12px #04193277)}
+section{transition:filter .52s ease}
+@media(prefers-reduced-motion:reduce){#dayview,section,button{transition:none}}
+:is(#family,#photos,#discord,#birth,#fame){position:absolute;bottom:max(6vh,env(safe-area-inset-bottom),20px);display:flex;gap:13px;padding:0 22px;width:auto;height:52px;border-radius:28px;border-color:#efc784;color:#ffdda2;background:#081324ec;font:600 16px Arial;box-shadow:0 6px 28px #0006}
+:is(#family,#photos,#discord,#birth,#fame):hover,:is(#family,#photos,#discord,#birth,#fame):focus-visible{background:#192940;transform:translateY(-2px)}
+:is(#family,#photos,#discord,#birth,#fame):after,#dismiss:after{display:none}
+:is(#family,#photos,#discord,#birth,#fame) small{padding-left:13px;border-left:1px solid #c89854aa}
+.day :is(#family,#photos,#discord,#birth,#fame){background:#ffefd2;color:#18273b}
+:is(#roster,#album,#birthdays,#hall){--ink:#f8f9ff;--gold:#ffda97;--line:#b6d9ff26;--muted:#bdcde2;background:#0b192c;color:var(--ink);border:1px solid #edc17f77;width:min(930px,94vw);max-height:88dvh;padding:clamp(17px,3vw,34px);border-radius:24px;box-shadow:0 25px 90px #0007;overflow:hidden}
+.day :is(#roster,#album,#birthdays,#hall){--ink:#112844;--gold:#98590b;--line:#18355224;--muted:#425876;background:#f8faff;color-scheme:light}
+:is(#roster,#album,#birthdays,#hall)[open]{display:flex;flex-direction:column}
+:is(#roster,#album,#birthdays,#hall)::backdrop{background:#020912bd}
+#dismiss{position:absolute;top:16px;right:16px;width:40px;height:40px;border-color:var(--line)}
+:is(#roster,#album,#birthdays,#hall) header{padding-right:45px}
+:is(#roster,#album,#birthdays,#hall) header small{font:600 11px Arial;letter-spacing:.32em;color:var(--gold)}
+:is(#roster,#album,#birthdays,#hall) h2{font:normal clamp(27px,4vw,42px) Georgia,serif;margin:6px 0 18px}
+:is(#roster,#album,#birthdays,#hall) label{display:flex;align-items:center;gap:10px;padding:0 14px;background:#8298b413;border:1px solid var(--line);border-radius:13px;color:var(--muted)}
+:is(#roster,#album,#birthdays,#hall) label:focus-within{border-color:var(--gold)}
+:is(#roster,#album,#birthdays,#hall) label svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8}
+#findName{flex:1;min-width:0;background:none;border:0;outline:none;color:var(--ink);font:16px Arial;height:46px}
+#findName::placeholder{color:var(--muted)}
+#matches{font:14px Arial;white-space:nowrap}
+#people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;list-style:none;margin:12px 0 0;padding:0 8px 0 0;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--muted) transparent;overscroll-behavior:contain}
+#people li{padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:13px;align-items:center;font:16px Arial;overflow-wrap:anywhere}
+#people li:before{content:attr(data-no);color:var(--gold);font:13px monospace}
+#people li[hidden]{display:none}
+#empty{text-align:center;padding:20px;color:var(--muted)}
+@media(max-width:815px){#people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:555px){#people{grid-template-columns:1fr}:is(#family,#photos,#discord,#birth,#fame){bottom:4vh;height:47px}}
+@media(max-height:480px){:is(#family,#photos,#discord,#birth,#fame){bottom:12px;height:40px}:is(#roster,#album,#birthdays,#hall) h2{margin-bottom:8px}:is(#roster,#album,#birthdays,#hall){padding:13px 20px}}
+#menu{position:absolute;bottom:max(6vh,env(safe-area-inset-bottom),18px);display:flex;align-items:center;gap:12px}
+#menu button{position:static}
+#album button:after,#viewer button:after{display:none}
+#album .close{position:absolute;top:16px;right:16px;width:40px;height:40px}
+#gallery{display:grid;grid-auto-rows:max-content;align-content:start;grid-template-columns:repeat(6,1fr);gap:12px;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+#gallery button{display:block;grid-column:span 3;width:100%;height:auto;aspect-ratio:2.23;border-radius:14px;overflow:hidden;background:#101b29;padding:0;border-color:var(--line);cursor:zoom-in}
+#gallery button:first-child{grid-column:span 4;aspect-ratio:2.23}
+#gallery button:nth-child(2){grid-column:span 2;aspect-ratio:auto;align-self:stretch;height:auto;min-height:0}
+#gallery button:last-child{grid-column:span 6;aspect-ratio:6.3}
+#gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#gallery button:focus-visible{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:-3px}
+#viewer{background:transparent;color:white;padding:0;border:none;max-width:none;max-height:none;width:100%;height:100%}
+#viewer::backdrop{background:#030912f7}
+#viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px;padding:16px}
+#viewer header,#viewer footer{display:flex;align-items:center;gap:14px;justify-content:center}
+#viewer header{justify-content:space-between}
+#viewer button,#album .close{width:42px;height:42px}
+#viewer img{width:100%;height:100%;object-fit:contain;touch-action:pan-y pinch-zoom;min-height:0;min-width:0}
+#viewer a{font-size:14px;color:#ffdda2;text-underline-offset:4px}
+#frameNo{font:16px Arial}
+@media(max-width:580px){
+ #menu{gap:7px;bottom:4vh}#menu button{font-size:14px;padding:0 13px;gap:7px}
+ #menu svg{width:19px}#menu small{padding-left:7px}
+ #gallery{gap:9px;grid-template-columns:1fr}
+ #gallery button:nth-child(n){grid-column:1;aspect-ratio:2.23;height:auto}
+ #gallery button:nth-child(2){aspect-ratio:1.35}
+ #gallery button:last-child{aspect-ratio:6.3}
+ #album h2{font-size:26px}
+ #viewer[open]{padding:10px}
+}
+@media(max-width:370px){#menu small{display:none}}
+@media(max-height:480px){#menu{bottom:12px}#viewer[open]{padding:5px;gap:4px}}
+#viewer #compare{width:auto;height:38px;display:flex;padding:0 13px;gap:8px;font:14px Arial;color:#ffdaa0;background:#172438;border-color:#dfb57688}
+#viewer #compare[hidden]{display:none}
+#viewer img.chatHD{align-self:center;justify-self:center;aspect-ratio:6.41;object-fit:cover;height:auto;max-width:calc((100dvh - 156px)*6.41)}
+#gallery button:last-child{aspect-ratio:6.41}
+#gallery .enhanced:before{content:"✧ ИИ";position:absolute;z-index:1;right:6px;bottom:5px;padding:3px 6px;background:#081529d9;color:#ffdc98;border-radius:6px;font-size:11px}
+@media(max-width:510px){#viewer header{gap:5px}#viewer a{font-size:12px}#viewer #compare{font-size:12px;padding:0 7px}#gallery .enhanced:last-child:before{font-size:9px;padding:1px 3px;right:2px;bottom:1px}}
+#credits{position:absolute;bottom:max(5px,env(safe-area-inset-bottom));font:11px Arial;text-align:center;background:#041322ba;color:#fff;padding:4px 10px;border-radius:10px}
+#credits a{color:#ffe2ad}
+#credits[hidden]{display:none}
+@media(max-height:600px){main #menu{bottom:30px}}
+@media(max-width:580px){main #menu{bottom:max(5vh,36px)}#credits{font-size:10px}}
+main{--top:max(24px,env(safe-area-inset-top));--warm:#ffda9c;--panel:#08162adb;--sub:#e3e8ef}
+.day main{--panel:#fffaf1ee;--warm:#874608;--sub:#18314e}
+#age,#holiday{position:absolute;top:var(--top);z-index:1;color:var(--warm);font-variant-numeric:tabular-nums}
+#age{left:max(3vw,20px);display:flex;align-items:center;gap:11px;background:var(--panel);height:50px;padding:0 16px;border:1px solid #efc78480;backdrop-filter:blur(14px);border-radius:16px;box-shadow:0 3px 12px #02071833;transition:background .45s,color .45s}
+#age svg{width:24px;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-width:1.6}
+#age b{display:block;font-size:16px}
+#age time{display:block;color:var(--sub);margin-top:3px;font-size:12px}
+#holiday{text-align:center;left:50%;transform:translateX(-50%);white-space:nowrap;text-shadow:0 2px 6px #00112c95;color:#ffdda5}
+#holiday small{display:block;text-transform:uppercase;font:600 10px Arial;letter-spacing:.22em;color:#fff2dc;margin-bottom:6px}
+#clockRead{font-size:clamp(20px,1.65vw,26px);font-weight:500;letter-spacing:.045em}
+#clockRead span{margin-left:12px;padding-left:12px;border-left:1px solid #ffda957d;color:white}
+#menu button{position:relative;bottom:auto;overflow:hidden}
+button svg{transition:transform .36s ease}
+@media(hover:hover){
+ nav button:hover,#menu button:hover,dialog button:hover{box-shadow:0 5px 24px #f2b44b51,inset 0 0 15px #ffdc9d24;border-color:#ffe0a9;transform:translateY(-3px)}
+
+ nav button:hover svg{transform:rotate(12deg) scale(1.1)}
+ #album #gallery button:hover{transform:none;box-shadow:none;border-color:var(--gold)}#album #gallery button:hover:not(:focus-visible){outline:none}
+
+
+}
+#menu button:active,nav button:active{transform:scale(.96)}
+@media(max-width:740px),(max-aspect-ratio:9/10){
+ main{--top:max(18px,env(safe-area-inset-top))}
+ #age{left:14px;gap:7px;padding:0 10px;height:44px;border-radius:14px}
+ #age b{font-size:14px}#age time{font-size:11px}
+ #age svg{width:19px}
+ nav{right:14px;gap:7px;top:var(--top)}
+ #holiday{top:max(calc(var(--top) + 70px),14vh)}
+ nav button:after{display:none}
+}
+@media(max-width:365px){#age svg{display:none}nav{gap:5px}nav button{width:40px}}
+@media(max-height:550px) and (min-aspect-ratio:9/10), (min-aspect-ratio:9/10) and (max-width:740px){
+ main{--top:12px}nav{top:12px;right:12px;gap:6px}
+ #age{left:12px;height:40px;padding:0 10px}#age svg{display:none}#age b{font-size:14px}#age time{font-size:11px}
+ #holiday{top:12px}#holiday small{font-size:9px;margin-bottom:3px}#clockRead{font-size:17px}
+ nav button{width:39px;height:39px}
+}
+@media(max-aspect-ratio:9/10) and (max-height:660px){section{top:41%}#holiday{top:76px}#clockRead{font-size:17px}.crest{width:10vw}h1{font-size:min(14vw,8vh)}}
+@media(max-height:405px) and (min-aspect-ratio:9/10){section{top:38%}.crest{width:26px}h1{font-size:11vh}}
+@media(prefers-reduced-motion:reduce){button,button svg,#menu button:before,#gallery img{animation:none!important;transition:none!important;transform:none!important}#menu button:before{display:none}}
+@media (any-hover:hover){
+button{isolation:isolate;--halo:radial-gradient(ellipse 48px 42px at var(--px,50%) var(--py,50%),#fff5cc80,#ffba454a 46%,transparent 100%)}
+#menu button{--halo:radial-gradient(ellipse 94px 62px,#ffda865e,#f8aa362e 54%,transparent)}
+.day button{--halo:radial-gradient(ellipse 42px 38px at var(--px,50%) var(--py,50%),#ffffffed 0%,#e9d6c7a8 45%,#b2957930 86%,transparent)}
+.day #menu button{--halo:radial-gradient(ellipse 93px 61px,#fffefa 0%,#f7ebdf 27%,#d8bfac96 58%,transparent)}
+button:not(#gallery button)::before{
+ content:"";position:absolute;inset:0;display:block;border-radius:inherit;background:var(--halo);
+ pointer-events:none;opacity:0;transition:opacity .18s;z-index:-1;padding:0
+}
+button:not(#gallery button).lit::before{opacity:1}
+
+.day #menu button.lit,.day nav button.lit,.day dialog button.lit{color:#231b10;border-color:#b9a18c;outline:none;box-shadow:0 5px 15px #35291e40,0 0 0 1px #fff8ef,0 0 16px #ebe2d381}
+.day #viewer #compare.lit{background:#fff3d5;color:#30250d}
+}
+@media(prefers-reduced-motion:reduce){button::before{transition:none!important}}
+#ed{position:absolute;pointer-events:none;left:max(12px,2vw,env(safe-area-inset-left));bottom:max(14px,2vh,env(safe-area-inset-bottom));height:clamp(76px,12.5vh,140px);aspect-ratio:120/150;filter:drop-shadow(0 2px 2px #020b2277)}
+#ed svg{height:100%;width:100%;overflow:visible}
+@media(max-width:600px){#ed{height:clamp(68px,10vh,95px)}}
+@media(max-height:510px){#ed{height:15vh}}
+#snowTrail{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:3}
+#snowTrail svg{position:absolute;fill:none;stroke:#f5fcff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 2px #81cfffaa)}
+.day #snowTrail svg{stroke:#fff;filter:drop-shadow(0 1px 1px #276299cc)}
+main:has(~ dialog[open]) #snowTrail{display:none}
+
+#menu button{white-space:nowrap}
+@media(max-width:700px){#menu{gap:7px}#menu button{font-size:14px;padding:0 12px;gap:6px}#menu svg{width:19px}}
+@media(max-width:530px){#menu small{display:none}#menu button{font-size:13px;padding:0 9px;gap:5px}#menu{gap:6px}}
+@media(max-width:374px){#family svg,#photos svg{display:none}#menu button{padding:0 8px}}
+
+#people li.leader{grid-column:1/-1;padding:12px 15px;margin:2px 0 5px;border:1px solid #dfae605e;border-radius:13px;background:linear-gradient(105deg,#efb55320,#efb55307);font-weight:600}
+#people .leader:before{content:none}
+#people .leader svg,#people .leader span{color:var(--gold)}
+#people .leader span{margin-left:auto;font:700 11px Arial;letter-spacing:.1em;text-transform:uppercase}
+
+main #menu{display:grid;grid-template-columns:repeat(4,auto);justify-content:center;row-gap:14px}
+#menu #birth{grid-column:1/-1;justify-self:center;display:flex;justify-content:center;gap:14px;width:min(390px,92vw);height:60px;border-radius:20px;padding:0 14px;text-align:left;font:600 15px Arial}
+#birth span{display:grid;min-width:0;gap:4px}
+#birth strong{overflow:hidden;text-overflow:ellipsis}
+#birth b{font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+#birth time{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums;font-size:14px;white-space:pre-line}
+#birth svg{flex:none}
+#birth svg:last-child{width:15px}
+#birth:after,#closeBirth:after{display:none}
+#birthdays{width:min(520px,94vw)}
+#closeBirth{position:absolute;right:14px;top:14px;height:38px;width:38px}
+#gift{border:1px solid #d9a86070;background:#ebb34916;color:var(--gold);padding:14px;border-radius:15px;text-align:center;font:16px Arial}
+#remaining{margin-top:5px;font:500 19px Arial;font-variant-numeric:tabular-nums}
+#dates{overflow:auto;overscroll-behavior:contain;list-style:none;padding:0 10px 0 0;margin:12px 0 0;scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
+#dates li{display:flex;align-items:center;justify-content:space-between;gap:8px;font:15px Arial;border-bottom:1px solid var(--line);padding:13px 0;overflow-wrap:anywhere}
+#dates time{color:var(--muted);white-space:nowrap;font-size:14px}
+#dates li.soon,#dates li.soon time{color:var(--gold);font-weight:bold}
+@media(max-width:530px){#menu #birth{width:min(330px,92vw);gap:7px;padding:0 10px;font-size:13px}#birth time{font-size:13px}#birth b{font-size:9px}}
+@media(max-height:540px){main #menu{row-gap:6px;bottom:16px}#menu #birth{height:42px;border-radius:22px}#birth span{gap:1px}#gift{padding:6px}#remaining{font-size:15px}}
+
+main #menu button::before{
+ inset:auto;left:var(--px,50%);top:var(--py,50%);width:190px;height:126px;
+ border-radius:0;transform:translate3d(-50%,-50%,0)
+}
+@media(prefers-reduced-motion:no-preference){
+ main #menu button::before{left:0;top:0;transform:translate3d(calc(var(--px,0px) - 50%),calc(var(--py,0px) - 50%),0);will-change:transform}
+}
+
+/* Keep scrolling surfaces independent of the scene and counter. */
+dialog button{backdrop-filter:none}
+#gallery,#people,#dates{min-height:0;contain:paint;will-change:scroll-position;overflow-x:hidden;overflow-y:auto}
+#gallery button{transition:none;box-shadow:none}
+#remaining{contain:layout paint;line-height:1.35}
+
+#hall{width:min(510px,94vw)}
+#closeHall{position:absolute;top:14px;right:14px;width:38px;height:38px}
+#closeHall:after{display:none}
+.honours{overflow:auto;overscroll-behavior:contain}
+.honours article+article{margin-top:14px}
+.honours article{border:1px solid #dca65470;border-radius:18px;background:linear-gradient(125deg,#e9b05117,transparent 75%);padding:clamp(15px,4vw,24px)}
+.honours h3{display:flex;align-items:center;gap:14px;color:var(--gold);font:normal clamp(21px,5vw,28px) Georgia,serif;margin:0 0 20px}
+.honours svg{flex:none;width:32px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+.honours ol{margin:0;list-style:none;padding:0 0 0 15px;font:16px/1.4 Arial}
+.honours li{position:relative;padding-left:23px}
+.honours li:not(:last-child){padding-bottom:18px}
+.honours li:not(:last-child):after{content:"";position:absolute;left:0;top:16px;bottom:-6px;width:1px;background:#dca65480}
+.honours li:before{content:"";position:absolute;top:7px;left:-4px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.honours span{display:block;color:var(--muted);font-size:14px;margin-top:3px}
+@media(max-width:840px){#menu button{font-size:14px;padding:0 12px;gap:7px}}
+@media(max-width:665px){#menu small{display:none}#menu button{padding:0 9px;font-size:13px;gap:5px}}
+@media(max-width:530px){
+ main #menu{grid-template-columns:repeat(2,minmax(0,1fr));width:min(330px,92vw);row-gap:8px}
+ #menu button{justify-content:center;height:42px}
+ #menu #birth{width:100%}
+ #menu svg{display:block;width:18px}
+ .honours ol{padding-left:6px}
+ .honours li{padding-left:16px}
+}
+</style></head>
+<body><main>
+<picture id="dayview"><source media="(max-aspect-ratio:9/10)" srcset="morn-phone.webp"><img alt="" decoding="async" src="morn-wide.webp"></picture>
+<div id="age"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6M17 2v6M3 10h18M12 18l-3-3a1.8 1.8 0 0 1 3-2 1.8 1.8 0 0 1 3 2Z"/></svg><div><b></b><time datetime="2024-05-03">с 3 мая 2024</time></div></div>
+<div id="holiday" role="timer" title="По киевскому времени"><small></small><div id="clockRead"></div></div>
+<nav aria-label="Настройки фона">
+<button id="snow" aria-label="Остановить снег" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M2.5 6.5l19 11M2.5 17.5l19-11M8.8 3.2 12 6.4l3.2-3.2M8.8 20.8l3.2-3.2 3.2 3.2M2.7 10.6l4.4-1.2L6 5M18 19l-1.1-4.4 4.4-1.2M2.7 13.4l4.4 1.2L6 19M18 5l-1.1 4.4 4.4 1.2"/><path class="slash" d="M2 2l20 20" stroke-width="2.6"/></svg></button>
+<button id="music" aria-label="Включить музыку" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V5l11-2v12.5M9 9l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/><path class="slash" d="M2 2l20 20" stroke-width="2.3"/></svg></button>
+<button id="theme" aria-label="Светлая тема"><svg viewBox="0 0 24 24" aria-hidden="true"><g id="sun"><circle cx="12" cy="12" r="4.8"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6 20 4"/></g><path id="moon" d="M21 14A10 10 0 0 1 10 3a9.5 9.5 0 1 0 11 11Z"/></svg></button></nav>
+<section><svg class="crest" viewBox="0 0 80 48" aria-hidden="true"><path d="M11 36 5 11l18 15L21 8l11 16 8-20 8 20L59 8l-2 18 18-15-6 25Q40 31 11 36M12 40Q40 35 68 40L67 44Q40 39 13 44Z"/><circle cx="40" cy="3" r="3"/><circle cx="4" cy="10" r="3"/><circle cx="76" cy="10" r="3"/></svg>
+<h1>GOTTI <span>FAMILY</span></h1><p>GRAND MOBILE</p></section>
+<canvas id="flakes" aria-hidden="true"></canvas><audio id="song" preload="none" loop src="winter-piano.mp3"></audio>
+<div id="ed" role="img" aria-label="Чиби-Эдвард в новогодней шапке">
+<svg viewBox="0 0 120 150" fill="none" stroke="#281c29" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="edgold" x2=".25" y2="1"><stop stop-color="#fff6a4"/><stop offset=".55" stop-color="#ffc93d"/><stop offset="1" stop-color="#d87d1e"/></linearGradient>
+<linearGradient id="edred" x2=".4" y2="1"><stop stop-color="#ff493a"/><stop offset=".75" stop-color="#c91426"/><stop offset="1" stop-color="#8e1025"/></linearGradient>
+<g id="edleg"><path fill="#303145" d="M-8-3H8L7 15H-7Z"/><path fill="#201f30" d="M-8 10H7L8 18Q17 18 15 25H-9Z"/><path stroke="#995039" stroke-width="4" d="M-6 15H5"/><path stroke="#69647b" d="M-6 21V18M-6 23H12"/></g>
+<g id="edarm"><path fill="url(#edred)" d="M-5-3Q4-7 7 3L8 21H-7L-8 6Z"/><path d="M-7 17L7 16 8 22H-7Z" fill="#941128"/><path fill="#ffefdf" d="M-5 22Q-8 34 2 32Q7 31 6 27Q11 24 6 21Z"/></g>
+<g id="edeye"><ellipse cy="1" rx="6.1" ry="8.8" fill="#904012"/><path fill="#ffcb3a" stroke="none" d="M-5 2Q0 7 5 1Q5 9 0 9Q-5 9-5 2"/><ellipse cy="-1" rx="2.7" ry="5" fill="#281c29" stroke="none"/><circle cx="-2" cy="-3" r="2.3" fill="white" stroke="none"/><path stroke-width="3" d="M-8-6Q-3-10 6-6"/></g>
+<path id="edstar" d="M0-8 2-2 7 0 2 2 0 8-2 2-7 0-2-2Z" fill="#ffdc6d" stroke="#fff3cc" stroke-width="1.4"/>
+</defs>
+<ellipse id="edshadow" cx="60" cy="145" rx="29" ry="4" fill="#051226" opacity=".52" stroke="none"/>
+<g id="edbody">
+<path id="edcoat" fill="url(#edred)" d="M47 87Q32 106 22 131L42 127 46 133 60 114 82 129 76 91Z"/>
+<g id="edbraid" fill="url(#edgold)"><path d="M36 67Q14 72 25 87Q12 89 19 100Q6 108 18 114L10 124Q29 121 24 110Q32 105 29 98Q39 93 34 85L46 77Z"/><path d="M25 87L33 91M18 99L26 104M16 112L24 110"/><path stroke="#402033" stroke-width="4" d="M16 113L24 111"/></g>
+<use id="edfootR" href="#edleg"/>
+<use id="edfootL" href="#edleg"/>
+<use id="edhandR" href="#edarm"/>
+<path fill="#232738" d="M44 91H76L78 119H43Z"/><path stroke="#efeee6" d="M53 92L61 103 70 92M61 103V116"/>
+<path fill="#744237" d="M45 111H75V117H45Z"/><rect x="57" y="111" width="9" height="6" fill="#f2bb52"/>
+<path fill="url(#edred)" d="M48 83L58 90 51 123 36 126 42 97Q26 79 48 83ZM68 88L73 123 82 125 76 96 83 86Z"/>
+<use id="edhandL" href="#edarm"/>
+<g id="edhead">
+<path fill="url(#edgold)" d="M24 77Q11 50 29 33L88 33Q101 53 94 80L88 71 76 86 45 84 32 88 32 76Z"/>
+<path fill="#ffdbb9" d="M32 50Q29 87 56 90Q85 94 91 70L89 48Z"/>
+<path fill="#ffbba4" d="M36 65Q22 59 28 72Q32 78 40 75"/>
+<path fill="#ffa093" opacity=".75" stroke="none" d="M40 73q8-5 13 1q-6 6-13-1M78 74q6-6 11-1q-5 5-11 1"/>
+<g id="edeyes"><use href="#edeye" x="52" y="65"/><use href="#edeye" x="80" y="65"/></g>
+<path id="edclosed" stroke-width="3.1" d="M46 68Q52 60 58 68M75 68Q80 60 85 68"/>
+<path id="edmouth" d="M61 79Q66 83 71 79"/>
+<path fill="url(#edgold)" d="M21 57Q20 30 49 26Q84 23 94 49L96 69 86 55 77 46 79 55Q67 52 62 41Q62 54 46 62L50 52Q37 63 40 81Q28 72 31 55L22 72Z"/>
+<path stroke="#fff3a3" stroke-width="3" d="M32 46L43 39M47 46L53 41M76 39L84 44"/>
+<path fill="url(#edred)" d="M24 41Q29 22 18 33L9 47Q4 22 25 15Q57-5 80 20L93 40Q54 31 24 41Z"/>
+<path stroke="#9e1526" stroke-width="3" d="M25 34L35 22M76 25L85 35"/>
+<circle fill="#fdf9ef" cx="12" cy="46" r="10"/>
+<path fill="#fffaf1" d="M19 39Q28 28 43 30Q58 25 72 30Q93 29 97 40Q101 53 88 47Q56 36 25 50Q15 52 19 39Z"/>
+<path fill="url(#edgold)" d="M58 43Q48 14 68 16Q57 19 62 41Z"/>
+</g></g>
+<g id="edjoy"><use href="#edstar" x="12" y="68"/><use href="#edstar" x="107" y="35"/><use href="#edstar" x="102" y="78"/></g>
+<path id="edzz" stroke="#faf5e2" stroke-width="3" d="M96 30h8l-8 8h8M102 12h12l-12 12h12"/>
+</svg></div><div id="menu" data-nosnippet><button id="birth" aria-haspopup="dialog" title="Дни рождения по киевскому времени"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M4 20v-9q0-2 2-2h12q2 0 2 2v9M4 13q2 4 5 1 3-3 6 0 3 3 5-1M8 9V6m4 3V5m4 4V6M8 3v-.5M12 2v-.5M16 3v-.5"/></svg><span><b>Дни рождения</b><strong id="nextPerson"></strong></span><time id="untilBirthday"></time><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button><button id="family" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M16 3a4 4 0 0 1 0 8m2 3q4 1 4 6"/></svg>Состав семьи<small id="amount"></small></button>
+<button id="fame" aria-haspopup="dialog" aria-controls="hall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5c0 5-3 8-6 8s-6-3-6-8ZM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 4v5m-5 0h10"/></svg>Зал славы</button><button id="photos" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.6"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg>Альбом<small>5</small></button>
+<button id="discord" type="button" aria-label="Discord Gotti Family"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M20.32 4.37A19.8 19.8 0 0 0 15.44 2.85L14.84 4.08a18.2 18.2 0 0 0-5.68 0L8.56 2.85a19.7 19.7 0 0 0-4.88 1.52C.59 8.94-.25 13.4.17 17.79a19.6 19.6 0 0 0 5.99 3.04l1.22-1.98-1.88-.91.46-.36c3.67 1.7 8.4 1.7 12.08 0l.46.36-1.88.91 1.22 1.98a19.6 19.6 0 0 0 5.99-3.04c.49-5.1-.84-9.52-3.51-13.42ZM8.1 15.3a2.2 2.5 0 1 1 0-5 2.2 2.5 0 1 1 0 5Zm7.8 0a2.2 2.5 0 1 1 0-5 2.2 2.5 0 1 1 0 5Z"/></svg>Discord</button></div>
+<div id="credits" hidden>«Тихая ночь» · <a href="https://github.com/sfzinstruments/SalamanderGrandPiano" target="_blank" rel="noopener">Salamander Grand Piano</a> · Alexander Holm · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> · сэмплы в обработке</div></main>
+<dialog id="album" aria-labelledby="albumTitle">
+<header><small>GOTTI FAMILY</small><h2 id="albumTitle">Семейный альбом</h2></header>
+<button class="close" aria-label="Закрыть альбом"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<div id="gallery"></div></dialog>
+<dialog id="viewer" aria-label="Просмотр скриншотов">
+<header><a id="original" target="_blank" rel="noopener">Открыть оригинал</a><button id="compare" hidden></button><button id="returnAlbum" aria-label="Вернуться в альбом"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+<img id="fullImage" alt="" draggable="false">
+<footer><button id="prev" aria-label="Предыдущий снимок"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<span id="frameNo" aria-live="polite"></span>
+<button id="next" aria-label="Следующий снимок"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></footer></dialog>
+<dialog id="hall" aria-labelledby="hallTitle">
+<header><small>GOTTI FAMILY</small><h2 id="hallTitle">Зал славы</h2></header>
+<button id="closeHall" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<div class="honours">
+<article>
+<h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5c0 5-3 8-6 8s-6-3-6-8ZM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 4v5m-5 0h10"/></svg>Mikaela Elriksonn</h3>
+<ol>
+<li><strong>Больница г. Южный</strong><span>Лидер организации · 1 срок</span></li>
+<li><strong>Администрация сервера</strong><span>Достиг 4-го уровня администратора</span></li>
+</ol>
+</article>
+<article>
+<h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5c0 5-3 8-6 8s-6-3-6-8ZM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 4v5m-5 0h10"/></svg>Lara Gotti</h3>
+<ol><li><strong>СМИ</strong><span>Несравненный лидер СМИ всех времен · 1 срок</span></li></ol>
+</article>
+</div>
+</dialog>
+<dialog id="birthdays" aria-labelledby="birthTitle">
+<header><small>GOTTI FAMILY</small><h2 id="birthTitle">Дни рождения</h2></header>
+<button id="closeBirth" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<div id="gift"><b id="who"></b><div id="remaining" role="timer"></div></div>
+<ol id="dates"></ol>
+</dialog>
+<dialog id="roster" aria-labelledby="rosterTitle">
+<header><small>GOTTI FAMILY</small><h2 id="rosterTitle">Состав семьи</h2></header>
+<button id="dismiss" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg><input id="findName" type="search" aria-label="Поиск по нику" placeholder="Поиск по нику" autocomplete="off"><span id="matches" aria-live="polite"></span></label>
+<ol id="people"></ol><div id="empty" hidden>Ник не найден. Попробуй часть имени.</div>
+</dialog>
+<script>
+const snow=document.querySelector('#snow'),music=document.querySelector('#music'),song=document.querySelector('#song'),flakes=document.querySelector('#flakes')
+function state(el,on,name){el.setAttribute('aria-pressed',String(on));el.setAttribute('aria-label',name)}
+const r=Math.random,ctx=flakes.getContext('2d')
+const field=[],sprites=[]
+let w,h,clock=0,last=0,frame=0
+for(const blur of [false,true]){
+ const c=document.createElement('canvas');c.width=c.height=64
+ const g=c.getContext('2d'),gradient=g.createRadialGradient(32,32,0,32,32,32)
+ gradient.addColorStop(0,'white')
+ gradient.addColorStop(blur?.25:.5,blur?'#f4faffaa':'#fcfdffff')
+ gradient.addColorStop(blur?.65:.72,blur?'#e2f3ff44':'#eefaff88')
+ gradient.addColorStop(1,'#ddecff00')
+ g.fillStyle=gradient;g.fillRect(0,0,64,64);sprites.push(c)
+}
+function spawn(p,initial){
+ const near=r()<.12
+ p.far=near?.55:1
+ p.z=p.far*(initial?.12+.88*r():1)
+ p.x=(r()-.5)*(near?.31:1.02)
+ p.y=(r()-.56)*(near?.3:1.04)
+ p.speed=.043+.032*r()
+ p.size=1.12+1.35*r()
+ p.phase=r()*Math.PI*2
+ p.brightness=.32+.36*r()
+}
+function resize(){
+ w=innerWidth;h=innerHeight
+ const dpr=Math.min(devicePixelRatio,2,1920/Math.max(w,h))
+ flakes.width=Math.round(w*dpr);flakes.height=Math.round(h*dpr)
+ ctx.setTransform(dpr,0,0,dpr,0,0)
+ const count=Math.min(415,Math.round(96+w*h/5700))
+ field.length=Math.min(field.length,count)
+ while(field.length<count){const p={};spawn(p,true);field.push(p)}
+ paint(0)
+}
+function paint(dt){
+ clock+=dt
+ const gust=Math.pow(.5+.5*Math.sin(clock*.52+.5*Math.sin(clock*.23)),3)
+ const wind=.006*Math.sin(clock*.4)+.009*Math.sin(clock*.31+.7)*gust
+ const unit=Math.min(w,h)
+ ctx.clearRect(0,0,w,h)
+ for(const p of field){
+  const a=clock*.67+p.phase
+  // Ease the last part of the approach to limit motion near the viewer.
+  const step=dt*Math.min(1,.15+1.65*p.z)
+  p.z-=step*p.speed*(1+.2*gust)
+  p.x+=step*(wind+.004*Math.cos(a))*unit/w
+  p.y+=step*(.009+.004*Math.sin(a*.86)+p.size*.0015)*unit/h
+  if(p.z<.095){spawn(p,false);continue}
+  const u=p.x/p.z,v=p.y/p.z
+  const x=w*(.5+u),y=h*(.46+v)
+  if(x< -40||x>w+40||y< -40||y>h+40){spawn(p,false);continue}
+  const size=Math.min(16,p.size/p.z)*Math.min(1.2,Math.max(.8,unit/790))
+  const close=Math.min(1,Math.max(0,(size-4)/4))
+  const k=Math.min(1,(p.far-p.z)*8,(p.z-.095)*5)
+  const fade=k*k*(3-2*k)
+  const title=Math.max(0,1-Math.hypot(u/.35,(v+.1)/.18))
+  const alpha=Math.max(0,p.brightness*fade*(1-.62*title))
+  if(close<1){ctx.globalAlpha=alpha*(1-close);ctx.drawImage(sprites[0],x-size/2,y-size/2,size,size)}
+  if(close>0){ctx.globalAlpha=alpha*.57*close;ctx.drawImage(sprites[1],x-size/2,y-size/2,size,size)}
+ }
+}
+function animate(now){
+ const dt=last?Math.min(.033,(now-last)/1000):0
+ last=now;paint(dt);frame=requestAnimationFrame(animate)
+}
+let modalOpen=false
+new MutationObserver(()=>{
+ const open=!!document.querySelector('dialog[open]')
+ if(open!==modalOpen){
+  modalOpen=open
+  syncSnow()
+  document.dispatchEvent(new Event('scenevisibility'))
+  updateClocks()
+ }
+}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['open']})
+function syncSnow(){
+ cancelAnimationFrame(frame);last=0
+ if(active&&!document.hidden&&!modalOpen)frame=requestAnimationFrame(animate)
+}
+resize()
+window.addEventListener('resize',resize)
+document.addEventListener('visibilitychange',syncSnow)
+let active=!matchMedia('(prefers-reduced-motion: reduce)').matches
+try{active=JSON.parse(localStorage.getItem('gottiSnow'))??active}catch{}
+function update(){syncSnow();state(snow,active,active?'Остановить снег':'Включить снег')}
+update()
+snow.onclick=()=>{active=!active;update();try{localStorage.setItem('gottiSnow',JSON.stringify(active))}catch{}}
+song.volume=.38
+music.onclick=async()=>{if(!song.paused){song.pause();return}try{await song.play()}catch{if(song.error)state(music,false,'Музыка недоступна')}}
+song.addEventListener('playing',()=>document.querySelector('#credits').hidden=false)
+song.addEventListener('pause',()=>document.querySelector('#credits').hidden=true)
+song.onplay=()=>state(music,true,'Выключить музыку')
+song.onpause=()=>state(music,false,'Включить музыку')
+const theme=document.querySelector('#theme')
+function setDay(day){
+ document.body.classList.toggle('day',day)
+ theme.setAttribute('aria-label',day?'Тёмная тема':'Светлая тема')
+ document.querySelector('meta[name="theme-color"]').content=day?'#146ec2':'#06132b'
+}
+try{setDay(localStorage.getItem('gottiDay')==='1')}catch{}
+theme.onclick=()=>{
+ const day=!document.body.classList.contains('day')
+ setDay(day)
+ try{localStorage.setItem('gottiDay',day?'1':'0')}catch{}
+}
+const members=["Lara Gotti","Mikaela Elriksonn","Maria Gotti","Gagik_Gotti","Maria_Elizarova","Sergey_Comorov","Wengalbi Gotti","Maksim Shutov","Elchin Gotti","Max Wellnes","Dmitry_Cartinger","Karl_Crips","Alex_Deada","Viktoriya_Portfolio","Nickolay_Gogol","German Shake","Timofey_Aliyev","Luka_Hard","Dmitry_Gentelman","Mark Evrochenko","Serafim_Gotti","Zahar_Gotti","Ruslan_Davidovich","Danielle_James","Ann Smit"]
+const roster=document.querySelector('#roster'),people=document.querySelector('#people'),query=document.querySelector('#findName')
+document.querySelector('#amount').textContent=members.length
+const clean=s=>s.toLowerCase().replace(/[\s_]+/g,'')
+const rows=members.map((name,i)=>{
+ const li=document.createElement('li')
+ li.textContent=name;li.value=i
+ if(i===0){
+  li.className='leader'
+  li.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 6l5 4 4-7 4 7 5-4-2 11H5zM6 20h12"/></svg>')
+  const badge=document.createElement('span')
+  badge.textContent='\u041b\u0438\u0434\u0435\u0440'
+  li.append(badge)
+ }else li.dataset.no=String(i).padStart(2,'0')
+ people.append(li);return li
+})
+function searchNames(){
+ const needle=clean(query.value)
+ let count=0
+ rows.forEach((li,i)=>{li.hidden=!clean(li.textContent).includes(needle);if(!li.hidden)count++})
+ document.querySelector('#matches').textContent=count+' из '+members.length
+ document.querySelector('#empty').hidden=!!count
+ people.scrollTop=0
+}
+query.oninput=searchNames
+document.querySelector('#family').onclick=()=>{query.value='';roster.showModal();searchNames()}
+document.querySelector('#dismiss').onclick=()=>roster.close()
+roster.onclick=e=>{if(e.target===roster){const b=roster.getBoundingClientRect();if(e.clientX<b.left||e.clientY<b.top||e.clientX>b.right||e.clientY>b.bottom)roster.close()}}
+const albumDlg=document.querySelector('#album'),viewerDlg=document.querySelector('#viewer'),big=document.querySelector('#fullImage')
+const shots=['Общее фото Gotti Family в гостиной','Четверо участников семьи','Встреча у чёрного седана','Семья у красного кабриолета','Фрагмент игрового чата']
+const paths=['memory-1.png','memory-2.png','memory-3.png','memory-4.png','memory-5.png']
+const previews=['preview-1.webp','preview-2.webp','preview-3.webp','preview-4.webp','preview-5.webp']
+const enhanced={1:'group-hd.png',3:'cabrio-hd.svg',4:'chat-hd.png'}
+const compare=document.querySelector('#compare')
+let position=0,startTouch=null,usingHD=false
+function chooseImage(hd){
+ usingHD=hd&&!!enhanced[position]
+ big.src=usingHD?enhanced[position]:paths[position]
+ big.classList.toggle('chatHD',usingHD&&position===4)
+ if(!enhanced[position]&&document.activeElement===compare)document.querySelector('#next').focus()
+ compare.hidden=!enhanced[position]
+ compare.textContent=usingHD?'✧ ИИ · Сравнить':'Оригинал · К ИИ'
+ compare.setAttribute('aria-label',usingHD?'Показать оригинал':'Показать обработку ИИ')
+}
+compare.onclick=()=>chooseImage(!usingHD)
+function displayShot(index){
+ position=(index+shots.length)%shots.length
+ chooseImage(true);big.alt=shots[position]
+ const link=document.querySelector('#original')
+ link.href=paths[position]
+ if(big.src.startsWith('data:'))link.download='Gotti-'+(position+1)+'.png'
+ document.querySelector('#frameNo').textContent=(position+1)+' / '+shots.length
+ if(!viewerDlg.open)viewerDlg.showModal()
+}
+document.querySelector('#photos').onclick=()=>{
+ if(!document.querySelector('#gallery button'))shots.forEach((alt,i)=>{
+  const btn=document.createElement('button'),img=new Image()
+  if(enhanced[i])btn.classList.add("enhanced");img.decoding='async';img.src=previews[i];img.alt=alt;btn.append(img)
+  btn.onclick=()=>displayShot(i)
+  document.querySelector('#gallery').append(btn)
+ })
+ albumDlg.showModal()
+}
+document.querySelector('#album .close').onclick=()=>albumDlg.close()
+document.querySelector('#returnAlbum').onclick=()=>viewerDlg.close()
+document.querySelector('#prev').onclick=()=>displayShot(position-1)
+document.querySelector('#next').onclick=()=>displayShot(position+1)
+viewerDlg.onkeydown=e=>{
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();displayShot(position+(e.key==='ArrowLeft'?-1:1))}
+}
+big.ontouchstart=e=>{startTouch=e.touches.length===1?e.touches[0]:null}
+big.ontouchend=e=>{
+ if(!startTouch)return
+ const dx=e.changedTouches[0].clientX-startTouch.clientX,dy=e.changedTouches[0].clientY-startTouch.clientY
+ if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4)displayShot(position+(dx<0?1:-1))
+ startTouch=null
+}
+albumDlg.onclick=e=>{if(e.target===albumDlg){const b=albumDlg.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)albumDlg.close()}}
+const kyiv=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'})
+function wallClock(t){
+ const parts={}
+ for(const part of kyiv.formatToParts(t))if(part.type!=='literal')parts[part.type]=Number(part.value)
+ return Date.UTC(parts.year,parts.month-1,parts.day,parts.hour,parts.minute,parts.second)
+}
+const dayMs=86400000
+function plural(n){return n%100>=11&&n%100<=14?'дней':n%10===1?'день':n%10>=2&&n%10<=4?'дня':'дней'}
+function calendar(t){
+ const today=Math.floor(wallClock(t)/dayMs)*dayMs
+ const year=new Date(today).getUTCFullYear()
+ const age=(today-Date.UTC(2024,4,3))/dayMs
+ const midnight=Date.UTC(year+1,0,1)
+ const target=midnight-(wallClock(midnight)-midnight)
+ const left=Math.max(0,Math.ceil((target-t)/1000))
+ const days=Math.floor(left/86400)
+ const time=[3600,60,1].map((scale,i)=>String(Math.floor(left/scale)%(i?60:24)).padStart(2,'0')).join(':')
+ return {age,days,time,year,holiday:today===Date.UTC(year,0,1)}
+}
+const birthdayData=[
+[1,3,'Alex_Deada'],[1,25,'Sergey_Comorov'],[1,30,'Ruslan_Davidovich'],
+[2,7,'Dmitry_Gentelman'],[2,19,'Danielle_James'],[2,25,'Алексей_Сова'],[2,26,'Adolf_Canslin'],
+[3,4,'Dmitry_Cartinger'],[3,7,'Mikaela Elriksonn'],[3,27,'Sasha_Pridantsev'],
+[4,15,'Albert_Gotti'],[4,20,'Gagik_Gotti'],[4,24,'Mark Evrochenko'],
+[5,6,'German Shake'],[5,17,'Yurii_Naiman'],[5,30,'Nickolay_Gogol'],
+[7,1,'Ann Smit'],[7,4,'Maksim Vens'],[7,9,'Maria Gotti'],[7,21,'Maria_Elizarova'],[7,25,'Max Wellnes'],
+[8,16,'Timur_Gorsheneev'],[8,24,'Serafim_Gotti'],[9,23,'Wengalbi Gotti'],
+[10,2,'Ahmed_Wengalbi'],[10,3,'Viktoriya_Portfolio'],[10,11,'Karl_Crips'],
+[12,27,'Timofey_Aliyev'],[12,28,'Luka_Hard'],[12,29,'Zahar_Gotti']]
+const birthDlg=document.querySelector('#birthdays'),dateList=document.querySelector('#dates')
+const dateLabel=new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'long',timeZone:'UTC'})
+let birthdayDay,upcoming
+function birthdaysAt(t){
+ const today=Math.floor(wallClock(t)/dayMs)*dayMs
+ if(today!==birthdayDay){
+  birthdayDay=today
+  const year=new Date(today).getUTCFullYear()
+  const ordered=birthdayData.map(([month,day,name])=>{
+   let date=Date.UTC(year,month-1,day)
+   if(date<today)date=Date.UTC(year+1,month-1,day)
+   return {date,name}
+  }).sort((a,b)=>a.date-b.date)
+  const first=ordered[0].date
+  const names=ordered.filter(row=>row.date===first).map(row=>row.name)
+  const label=dateLabel.format(first)
+  const midnight=first-(wallClock(first)-first)
+  upcoming={midnight,now:today===first}
+  document.querySelector('#nextPerson').textContent=names.length===1?names[0]:names.length+' именинника'
+  document.querySelector('#who').textContent=names.join(' и ')+' · '+label
+  dateList.replaceChildren(...ordered.map(({date,name})=>{
+   const li=document.createElement('li'),stamp=document.createElement('time')
+   li.textContent=name
+   stamp.dateTime=new Date(date).toISOString().slice(0,10)
+   stamp.textContent=date===today?'Сегодня':dateLabel.format(date)
+   if(date===first)li.className='soon'
+   li.append(stamp)
+   return li
+  }))
+ }
+ const seconds=Math.max(0,Math.ceil((upcoming.midnight-t)/1000))
+ const d=Math.floor(seconds/86400)
+ const hms=[3600,60,1].map((n,i)=>String(Math.floor(seconds/n)%(i?60:24)).padStart(2,'0')).join(':')
+ const left=(d?d+' '+plural(d)+' ':'')+hms
+ if(!modalOpen)document.querySelector('#untilBirthday').textContent=upcoming.now?'Сегодня!':left.replace(/ (\d+:)/,'\n$1')
+ document.querySelector('#remaining').textContent=upcoming.now?'С днём рождения!':'Осталось '+left
+}
+document.querySelector('#birth').onclick=()=>{birthDlg.showModal();dateList.scrollTop=0}
+document.querySelector('#closeBirth').onclick=()=>birthDlg.close()
+birthDlg.onclick=e=>{
+ if(e.target!==birthDlg)return
+ const box=birthDlg.getBoundingClientRect()
+ if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)birthDlg.close()
+}
+
+let timerId
+function updateClocks(){
+ clearTimeout(timerId)
+ if(document.hidden||(modalOpen&&!birthDlg.open))return
+ timerId=setTimeout(updateClocks,1010-Date.now()%1000)
+ birthdaysAt(Date.now())
+ if(modalOpen)return
+ const {age,days,time,year,holiday}=calendar(Date.now())
+ document.querySelector('#age b').textContent='Вместе '+age+' '+plural(age)
+ document.querySelector('#holiday small').textContent=holiday?'GOTTI FAMILY':'До Нового года'
+ document.querySelector('#clockRead').innerHTML=holiday?'С Новым годом!':days+' '+plural(days)+'<span>'+time+'</span>'
+
+}
+document.addEventListener('visibilitychange',updateClocks)
+updateClocks()
+let illuminated=null
+const quiet=matchMedia('(prefers-reduced-motion: reduce)')
+let glowFrame=0,pointerX=0,pointerY=0
+function clearGlow(){
+ cancelAnimationFrame(glowFrame);glowFrame=0
+ if(illuminated)illuminated.classList.remove('lit')
+ illuminated=null
+}
+function followMouse(e){
+ if(e.pointerType!=='mouse')return
+ const button=e.target.closest('button:not(#gallery button)')
+ if(button!==illuminated)clearGlow()
+ if(!button)return
+ pointerX=e.clientX;pointerY=e.clientY
+ illuminated=button
+ if(glowFrame)return
+ glowFrame=requestAnimationFrame(()=>{
+  glowFrame=0
+  const box=button.getBoundingClientRect()
+  const x=pointerX-box.left-button.clientLeft,y=pointerY-box.top-button.clientTop
+  button.style.setProperty('--px',quiet.matches?'50%':Math.round(x)+'px')
+  button.style.setProperty('--py',quiet.matches?'50%':Math.round(y)+'px')
+  button.classList.add('lit')
+ })
+}
+document.addEventListener('pointermove',followMouse)
+document.addEventListener('pointerover',followMouse)
+document.addEventListener('pointerout',e=>{if(illuminated&&!illuminated.contains(e.relatedTarget))clearGlow()})
+window.addEventListener('blur',clearGlow)
+;
+(()=>{
+const ids=['ed','edshadow','edbody','edfootL','edfootR','edhandL','edhandR','edhead','edbraid','edcoat','edeyes','edclosed','edmouth','edjoy','edzz']
+const [pet,shadow,body,left,right,arm,farArm,head,braid,coat,eyes,closed,mouth,stars,zzz]=ids.map(id=>document.getElementById(id))
+const set=(el,tr)=>el.setAttribute('transform',tr)
+const rot=(a,x,y)=>'rotate('+a+' '+x+' '+y+')'
+const move=(x,y)=>'translate('+x+' '+y+')'
+const sin=Math.sin
+const interval=()=>30+20*Math.random()
+let age=0,next=interval(),action=0,lastTime=0,raf=0
+function place(){
+ const menu=document.getElementById('menu').getBoundingClientRect()
+ const edge=pet.getBoundingClientRect().right+12
+ pet.style.bottom=edge>menu.left?(innerHeight-menu.top+6)+'px':''
+}
+set(left,move(52,119));set(right,move(68,119))
+function pose(dt){
+ age+=dt
+ if(age>=next+2.8){action=(action+1)%3;next+=interval()}
+ const phase=Math.max(0,(age-next)/2.8)
+ const feel=Math.min(1,phase*6,(1-phase)*6)
+ const wave=action===0?feel:0,happy=action===1?feel:0,sleepy=action===2?feel:0
+ const breath=sin(age*1.8)
+ set(arm,move(42,95)+rot(14+wave*(123+19*sin(phase*26))+happy*100+sleepy*122,0,0))
+ set(farArm,move(76,94)+rot(-10-wave*9-happy*111-sleepy*130,0,0))
+ set(head,move(0,breath*.85)+rot(-8*wave+9*sleepy+happy*5*sin(phase*17),60,86))
+ set(braid,rot(1.6*breath,33,73))
+ const shut=happy>.2||sleepy>.2||age%3.7<.13
+ eyes.style.display=shut?'none':''
+ closed.style.display=shut?'':'none'
+ closed.setAttribute('d',sleepy>.2?'M46 67q6 4 12 0M75 67q5 4 10 0':'M46 68Q52 60 58 68M75 68Q80 60 85 68')
+ mouth.setAttribute('d',happy>.2?'M60 77H72Q66 91 60 77Z':sleepy>.2?'M64 79a2 3 0 1 0 4 0a2 3 0 1 0-4 0':'M61 79Q66 83 71 79')
+ mouth.setAttribute('fill',happy>.2?'#f88075':'none')
+ stars.style.opacity=happy;zzz.style.opacity=sleepy
+ set(stars,move(0,3*sin(age*9)));set(zzz,move(0,-phase*9))
+}
+function loop(now){
+ const dt=lastTime?Math.min(.045,(now-lastTime)/1000):0
+ lastTime=now
+ if(!modalOpen)pose(dt)
+ raf=requestAnimationFrame(loop)
+}
+function start(){
+ cancelAnimationFrame(raf);lastTime=0
+ if(modalOpen||document.hidden)return
+ place()
+ if(quiet.matches){age=.6;next=interval()}
+ pose(0)
+ if(!quiet.matches&&!document.hidden)raf=requestAnimationFrame(loop)
+}
+new ResizeObserver(place).observe(document.getElementById('menu'))
+window.addEventListener('resize',start)
+document.addEventListener('visibilitychange',start)
+document.addEventListener('scenevisibility',start)
+quiet.addEventListener('change',start)
+start()
+})()
+;(()=>{
+const trail=document.createElement('div')
+trail.id='snowTrail'
+trail.setAttribute('aria-hidden','true')
+document.querySelector('main').append(trail)
+const crystal=document.createElementNS('http://www.w3.org/2000/svg','svg')
+crystal.setAttribute('viewBox','-9 -9 18 18')
+for(let angle=0;angle<360;angle+=60){
+ const spoke=document.createElementNS(crystal.namespaceURI,'path')
+ spoke.setAttribute('d','M0 0V-8M-2.4-6.6 0-4.4 2.4-6.6')
+ spoke.setAttribute('transform','rotate('+angle+')')
+ crystal.append(spoke)
+}
+// Reuse the same small set of flakes. Only transforms and opacity change.
+const pool=Array.from({length:13},()=>{
+ const f=crystal.cloneNode(true)
+ f.style.cssText='width:15px;height:15px;left:0;top:0;opacity:0'
+ trail.append(f)
+ return {f,anim:null}
+})
+let prev=null,gap=0,cursor=0
+function clearTrail(){
+ prev=null;gap=0
+ for(const slot of pool)slot.anim?.cancel()
+}
+function emit(x,y){
+ const slot=pool[cursor]
+ cursor=(cursor+1)%pool.length
+ slot.anim?.cancel()
+ const scale=.6+Math.random()*.4,tilt=Math.random()*60,dx=Math.random()*16-8
+ const transform=(a,b,r,s)=>'translate3d('+(a-7.5)+'px,'+(b-7.5)+'px,0) rotate('+r+'deg) scale('+s+')'
+ slot.anim=slot.f.animate([
+  {transform:transform(x,y,tilt,scale),opacity:.94},
+  {transform:transform(x+dx,y+16,tilt+65,scale*.22),opacity:0}
+ ],{duration:560,easing:'ease-out'})
+}
+document.addEventListener('pointermove',e=>{
+ if(e.pointerType!=='mouse'||quiet.matches||!active||document.hidden||modalOpen)return
+ const x=e.clientX,y=e.clientY,t=performance.now()
+ if(!prev||t-prev.t>180){prev={x,y,t};gap=0;return}
+ const dx=x-prev.x,dy=y-prev.y,d=Math.hypot(dx,dy)
+ if(d>0){
+  const step=16
+  for(let s=Math.max(step-gap,d-12*step);s<=d;s+=step)emit(prev.x+dx*s/d,prev.y+dy*s/d)
+  gap=(gap+d)%step
+ }
+ prev={x,y,t}
+})
+document.querySelectorAll('dialog').forEach(el=>el.addEventListener('beforetoggle',clearTrail))
+snow.addEventListener('click',clearTrail)
+document.documentElement.addEventListener('pointerleave',clearTrail)
+window.addEventListener('blur',clearTrail)
+quiet.addEventListener('change',clearTrail)
+})()
+
+document.getElementById('discord').onclick=()=>window.open('https://discord.gg/Kb4jfxRE6u','_blank','noopener,noreferrer');
+const hallDialog=document.getElementById('hall')
+document.getElementById('fame').onclick=()=>hallDialog.showModal()
+document.getElementById('closeHall').onclick=()=>hallDialog.close()
+hallDialog.onclick=e=>{
+ if(e.target!==hallDialog)return
+ const box=hallDialog.getBoundingClientRect()
+ if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)hallDialog.close()
+}
+</script></body></html>
